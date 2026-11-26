@@ -10,7 +10,7 @@ const links = [
   { href: "/#solutions", label: "Solutions" },
   { href: "/#realisations", label: "Réalisations" },
   { href: "/tarifs", label: "Tarifs" },
-  { href: "/#pourquoi", label: "Agence" },
+  { href: "/agence-web-nador", label: "Agence" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];

@@ -8,12 +8,20 @@ const nextConfig: NextConfig = {
   // Anciennes URL (ancien site) encore indexées : redirections 301.
   async redirects() {
     const countries = "maroc|france|belgique|suisse|pays-bas";
+    // Exclut les 3 pages services actuelles (sinon boucle de redirection)
+    const old = "(?!creation-site-web-nador$|referencement-seo-nador$|marketing-digital-nador$)";
     return [
-      { source: "/services", destination: "/tarifs", permanent: true },
-      { source: "/services/:slug*", destination: "/tarifs", permanent: true },
-      { source: "/agence", destination: "/", permanent: true },
-      { source: "/a-propos", destination: "/", permanent: true },
+      { source: "/services", destination: "/agence-web-nador", permanent: true },
+      // Anciennes pages services -> nouvelles pages locales (les 3 slugs actuels sont exclus)
+      { source: `/services/:slug(${old}(?:creation-site.*|site-.*|.*site-web.*))`, destination: "/services/creation-site-web-nador", permanent: true },
+      { source: `/services/:slug(${old}(?:.*seo.*|referencement.*))`, destination: "/services/referencement-seo-nador", permanent: true },
+      { source: `/services/:slug(${old}(?:marketing.*|.*ads.*|reseaux.*))`, destination: "/services/marketing-digital-nador", permanent: true },
+      { source: `/services/:slug(${old}.*)`, destination: "/tarifs", permanent: true },
+      { source: "/agence", destination: "/agence-web-nador", permanent: true },
+      { source: "/a-propos", destination: "/agence-web-nador", permanent: true },
       { source: "/devis", destination: "/contact", permanent: true },
+      { source: "/maroc/nador", destination: "/agence-web-nador", permanent: true },
+      { source: "/maroc", destination: "/agence-web-nador", permanent: true },
       { source: `/:country(${countries})`, destination: "/", permanent: true },
       { source: `/:country(${countries})/:city`, destination: "/", permanent: true },
       { source: "/realisations/:slug", destination: "/realisations", permanent: true },

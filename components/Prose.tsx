@@ -16,7 +16,7 @@ function inline(text: string, key = 0): ReactNode[] {
     if (m.index > last) out.push(text.slice(last, m.index));
     const t = m[0];
     if (t.startsWith("**")) {
-      out.push(<strong key={k++} className="font-semibold text-ink">{t.slice(2, -2)}</strong>);
+      out.push(<strong key={k++} className="font-semibold text-ink">{inline(t.slice(2, -2), k * 100)}</strong>);
     } else if (t.startsWith("`")) {
       out.push(<code key={k++} className="rounded bg-violet-pale px-1.5 py-0.5 text-[0.9em] text-violet-dark">{t.slice(1, -1)}</code>);
     } else {

@@ -6,7 +6,7 @@ import { services } from "@/lib/content";
 import { areasServed } from "@/lib/seo";
 
 const agence = [
-  { href: "/#pourquoi", label: "Notre agence" },
+  { href: "/agence-web-nador", label: "Agence web à Nador" },
   { href: "/#solutions", label: "Nos solutions" },
   { href: "/solutions/infinityhr", label: "InfinityHR" },
   { href: "/solutions/assistant-whatsapp-cabinet-medical", label: "Assistant RDV WhatsApp" },

@@ -24,7 +24,7 @@ export const services: Service[] = [
     tags: ["PHP", "Laravel", "Next.js", "MySQL"],
     from: "1 500 MAD",
     delay: "2 à 4 semaines (vitrine)",
-    href: "/tarifs#creation-site-web",
+    href: "/services/creation-site-web-nador",
   },
   {
     icon: "mobile",
@@ -44,7 +44,7 @@ export const services: Service[] = [
     tags: ["Google Search Console", "GA4", "Schema.org", "Ahrefs / Semrush"],
     from: "1 500 MAD/mois",
     delay: "Premiers résultats en 4 à 8 semaines",
-    href: "/tarifs#referencement-seo",
+    href: "/services/referencement-seo-nador",
   },
   {
     icon: "megaphone",
@@ -54,7 +54,7 @@ export const services: Service[] = [
     tags: ["Meta Business", "Google Ads", "Meta Ads", "Canva / Suite créative"],
     from: "1 500 MAD/mois",
     delay: "Devis détaillé sous 24 h",
-    href: "/tarifs#marketing-ads",
+    href: "/services/marketing-digital-nador",
   },
   {
     icon: "ai",
