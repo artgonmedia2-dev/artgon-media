@@ -64,7 +64,7 @@ export const services: Service[] = [
     tags: ["Claude", "n8n", "API IA", "WhatsApp Business API"],
     from: "3 000 MAD",
     delay: "Selon le workflow, devis sous 24 h",
-    href: "/tarifs#automatisation-ia",
+    href: "/services/automatisation-ia-nador",
   },
   {
     icon: "gear",

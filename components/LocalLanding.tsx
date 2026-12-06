@@ -221,7 +221,7 @@ export default function LocalLanding({ page }: { page: LocalPage }) {
           </div>
 
           <h2 className="mt-16 text-center font-display text-2xl font-bold text-ink">À voir aussi</h2>
-          <div className="mx-auto mt-8 grid max-w-5xl gap-4 sm:grid-cols-3">
+          <div className="mx-auto mt-8 grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {others.map((o) => (
               <Link
                 key={o.slug}

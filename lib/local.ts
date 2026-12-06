@@ -61,7 +61,7 @@ Zones couvertes : ${zones}, ainsi que le reste du Maroc et l'Europe à distance.
 - **[Création de site web à Nador](/services/creation-site-web-nador)** : site vitrine, catalogue ou boutique en ligne, rapide et adapté au mobile.
 - **[Référencement SEO à Nador](/services/referencement-seo-nador)** : apparaître sur Google et Google Maps quand vos clients cherchent votre métier à Nador.
 - **[Marketing digital à Nador](/services/marketing-digital-nador)** : réseaux sociaux, vidéos, campagnes Meta Ads et Google Ads.
-- **Applications mobiles** Android et iOS (Flutter) et **automatisation par IA**, par exemple l'[assistant WhatsApp de prise de rendez-vous](/solutions/assistant-whatsapp-cabinet-medical) pour les cabinets médicaux.
+- **Applications mobiles** Android et iOS (Flutter) et **[automatisation par IA](/services/automatisation-ia-nador)**, par exemple l'[assistant WhatsApp de prise de rendez-vous](/solutions/assistant-whatsapp-cabinet-medical) pour les cabinets médicaux.
 
 Tous les prix et délais sont publiés sur la page [Tarifs](/tarifs).
 
@@ -307,6 +307,83 @@ Les formules et prix sont détaillés sur la page [Tarifs](/tarifs#marketing-ads
     priceFrom: "1500",
     cases: ["Nador West Wood", "Ligna Collection"],
     cta: "Parler de ma stratégie",
+  },
+  {
+    slug: "automatisation-ia-nador",
+    path: "/services/automatisation-ia-nador",
+    icon: "ai",
+    name: "Automatisation IA",
+    h1: "Automatisation IA à Nador",
+    metaTitle: "Automatisation IA à Nador — WhatsApp",
+    description:
+      "Assistants WhatsApp, prise de rendez-vous, réponses clients et workflows automatisés par IA pour les entreprises de Nador. Dès 3 000 MAD, devis sous 24 h.",
+    eyebrow: "Service · Automatisation par IA",
+    answer:
+      "Artgon MEDIA automatise les tâches répétitives des entreprises de Nador avec l'intelligence artificielle : assistant WhatsApp qui répond aux clients et prend les rendez-vous, rappels automatiques, qualification des demandes et workflows entre vos outils. Projets dès 3 000 MAD, devis détaillé sous 24 h.",
+    facts: [
+      { label: "Prix", value: "Dès 3 000 MAD" },
+      { label: "Devis", value: "Sous 24 h" },
+      { label: "Outils", value: "n8n, API IA, WhatsApp" },
+      { label: "Exemple", value: "Assistant RDV WhatsApp" },
+    ],
+    body: `
+## Ce que l'IA peut faire pour votre entreprise
+
+Beaucoup d'entreprises de Nador passent des heures chaque jour à répondre aux mêmes messages WhatsApp, à noter des rendez-vous à la main ou à recopier des informations d'un outil à l'autre. Ces tâches peuvent être automatisées, sans changer votre façon de travailler.
+
+- **Assistant WhatsApp** : il répond aux questions fréquentes (horaires, prix, adresse), 24 h/24, en français, en arabe ou en darija.
+- **Prise de rendez-vous** : le client choisit un créneau libre directement dans WhatsApp, puis reçoit un rappel.
+- **Qualification des demandes** : l'assistant pose les bonnes questions et vous transmet une demande complète, prête à traiter.
+- **Workflows automatisés** : un nouveau formulaire, une commande ou un devis déclenche les bonnes actions (e-mail, tableau, notification) sans ressaisie.
+
+## Un exemple concret : l'assistant de rendez-vous pour cabinets médicaux
+
+Nous avons conçu un [assistant WhatsApp de prise de rendez-vous](/solutions/assistant-whatsapp-cabinet-medical) pour les cabinets médicaux de Nador :
+
+- le patient prend rendez-vous sur WhatsApp, même le soir ;
+- il reçoit un rappel la veille et 2 heures avant, avec les boutons « Je confirme » et « J'annule » ;
+- un créneau annulé est proposé automatiquement au premier patient en liste d'attente ;
+- le secrétariat suit l'agenda du jour sur une page web simple ;
+- aucune donnée médicale ne transite par WhatsApp.
+
+Le même principe s'adapte à un salon, une auto-école, un centre de formation ou tout commerce qui prend des rendez-vous.
+
+## Comment nous travaillons
+
+1. **Analyse gratuite** de vos tâches répétitives : ce qui peut être automatisé, et ce qui doit rester humain.
+2. **Devis détaillé sous 24 h**, avec le prix et le délai.
+3. **Mise en place** sur votre numéro WhatsApp Business (avec les modèles de messages validés par Meta) et vos outils.
+4. **Formation et suivi** : vous gardez la main, et l'assistant vous transmet toujours les cas qu'il ne sait pas traiter.
+
+## Ce que nous ne faisons pas
+
+Un assistant ne remplace pas votre équipe : il traite les demandes simples et vous transmet les autres. Nous ne promettons pas une IA qui « fait tout ». Nous automatisons ce qui fait gagner du temps, de façon fiable et conforme à la loi 09-08 sur les données personnelles.
+
+Pour aller plus loin, lisez notre guide : [chatbot WhatsApp pour entreprise au Maroc](/blog/chatbot-whatsapp-ia-entreprise-maroc).
+`,
+    faq: [
+      {
+        q: "Combien coûte un assistant WhatsApp à Nador ?",
+        a: "Les projets d'automatisation commencent à 3 000 MAD chez Artgon MEDIA. Le prix dépend du nombre de tâches automatisées et des outils à connecter ; le devis détaillé est envoyé sous 24 h.",
+      },
+      {
+        q: "Faut-il changer de numéro WhatsApp ?",
+        a: "Non. L'assistant fonctionne sur un numéro WhatsApp Business. Nous vous accompagnons pour le configurer et faire valider les modèles de messages par Meta.",
+      },
+      {
+        q: "L'assistant répond-il en darija ?",
+        a: "Oui. Les réponses peuvent être rédigées en français, en arabe ou en darija, selon votre clientèle.",
+      },
+      {
+        q: "Que se passe-t-il si l'assistant ne sait pas répondre ?",
+        a: "Il transmet la conversation à une personne de votre équipe. Les cas sensibles, comme les urgences dans un cabinet médical, sont toujours redirigés vers un humain ou le bon service.",
+      },
+    ],
+    forfait: "automatisation-ia",
+    serviceType: "Automatisation par intelligence artificielle",
+    priceFrom: "3000",
+    cases: [], // pas de projet d'automatisation publié en étude de cas : l'exemple est la solution WhatsApp
+    cta: "Demander une analyse gratuite",
   },
 ];
 
