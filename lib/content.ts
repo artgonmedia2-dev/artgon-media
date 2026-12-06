@@ -160,6 +160,7 @@ export const projects: Project[] = [
 
 /** Fiche complète d'une réalisation (page /realisations). */
 export type CaseStudy = {
+  slug: string; // adresse /realisations/[slug] (reprise de l'ancien site)
   title: string;
   cat: string;
   context: string;
@@ -173,6 +174,7 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "nador-west-wood",
     title: "Nador West Wood",
     cat: "Industrie du bois",
     context: "Fabricant de panneaux MDF, Selouane (Nador) · 2026",
@@ -188,6 +190,7 @@ export const caseStudies: CaseStudy[] = [
     url: "https://nadorwestwood.com",
   },
   {
+    slug: "ligna-collection",
     title: "Ligna Collection",
     cat: "E-commerce artisanal",
     context: "Marque de vases et bougies faits main, Maroc · 2026",
@@ -203,13 +206,14 @@ export const caseStudies: CaseStudy[] = [
     url: "https://ligna-collection.com",
   },
   {
+    slug: "fit-journey",
     title: "Fit Journey",
     cat: "Application mobile",
     context: "Plateforme de coaching sportif, Maroc · Démo en ligne · 2026",
     desc: "Application de coaching sportif au Maroc : trouver un coach vérifié, réserver une séance à domicile ou en salle, payer et suivre ses progrès. Applications iOS, Android et web.",
     points: [
       "iOS, Android et web (une seule base de code)",
-      "Réservations, paiements, messagerie",
+      "Réservations et paiements",
       "Tableau de bord administrateur",
       "Audit qualité et sécurité corrigé",
     ],
@@ -217,6 +221,7 @@ export const caseStudies: CaseStudy[] = [
     image: "/realisations/fit-journey.webp",
   },
   {
+    slug: "diaspora-immobilier-conseil",
     title: "Diaspora Immobilier Conseil",
     cat: "Plateforme immobilière",
     context: "Madar Invest Algérie, Boumerdès · 2026",
@@ -232,6 +237,7 @@ export const caseStudies: CaseStudy[] = [
     url: "https://diasporaimmobilierconseil.com",
   },
   {
+    slug: "ritt",
     title: "RITT",
     cat: "Site vitrine logistique",
     context: "Transitaire international, Maroc et Afrique · 2026",
@@ -246,6 +252,7 @@ export const caseStudies: CaseStudy[] = [
     image: "/realisations/ritt.webp",
   },
   {
+    slug: "maison-indigo",
     title: "Maison Indigo",
     cat: "E-commerce mode",
     context: "Marque de jeans premium, Maroc · Projet en cours · 2026",

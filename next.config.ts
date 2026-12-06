@@ -28,7 +28,6 @@ const nextConfig: NextConfig = {
       { source: "/maroc", destination: "/agence-web-nador", permanent: true },
       { source: `/:country(${countries})`, destination: "/", permanent: true },
       { source: `/:country(${countries})/:city`, destination: "/", permanent: true },
-      { source: "/realisations/:slug", destination: "/realisations", permanent: true },
       { source: "/og/:path*", destination: "/opengraph-image", permanent: true },
     ];
   },

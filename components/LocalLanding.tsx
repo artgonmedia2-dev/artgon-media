@@ -167,7 +167,11 @@ export default function LocalLanding({ page }: { page: LocalPage }) {
                     </div>
                   ) : null}
                   <div className="p-6">
-                    <h3 className="font-display text-lg font-semibold text-ink">{c.title}</h3>
+                    <h3 className="font-display text-lg font-semibold text-ink">
+                      <Link href={`/realisations/${c.slug}`} className="hover:text-violet-brand">
+                        {c.title}
+                      </Link>
+                    </h3>
                     <p className="mt-1 text-xs text-mute">{c.context}</p>
                     <p className="mt-3 text-sm leading-relaxed text-ink-soft">{c.desc}</p>
                   </div>

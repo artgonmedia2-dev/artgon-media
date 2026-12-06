@@ -202,7 +202,9 @@ export default function RealisationsPage() {
                   ) : null}
                 </div>
                 <h2 className="mt-3 font-display text-[clamp(1.6rem,3vw,2.25rem)] font-bold leading-tight text-ink">
-                  {c.title}
+                  <Link href={`/realisations/${c.slug}`} className="transition-colors hover:text-violet-brand">
+                    {c.title}
+                  </Link>
                 </h2>
                 <p className="mt-2 text-sm text-mute">{c.context}</p>
                 <p className="mt-5 leading-relaxed text-ink-soft">{c.desc}</p>
@@ -223,7 +225,15 @@ export default function RealisationsPage() {
                   ))}
                 </ul>
 
-                <div className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
+                <Link
+                  href={`/realisations/${c.slug}`}
+                  className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-violet-brand hover:text-teal-dark"
+                >
+                  Lire l&apos;étude de cas<span className="sr-only"> {c.title}</span>
+                  <Icon name="arrow" className="h-4 w-4" />
+                </Link>
+
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
                   <ul className="flex flex-wrap gap-x-3 gap-y-1">
                     {c.tags.map((t) => (
                       <li key={t} className="text-sm font-semibold text-violet-brand">

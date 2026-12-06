@@ -64,7 +64,7 @@ export function GET() {
   lines.push("## Réalisations");
   lines.push(`Page complète : ${SITE_URL}/realisations`);
   for (const p of caseStudies) {
-    lines.push(`- ${p.title} (${p.context}) : ${p.desc} Points clés : ${p.points.join(", ")}.`);
+    lines.push(`- ${p.title} (${p.context}) : ${p.desc} Points clés : ${p.points.join(", ")}. Page : ${SITE_URL}/realisations/${p.slug}`);
   }
   lines.push("");
 
