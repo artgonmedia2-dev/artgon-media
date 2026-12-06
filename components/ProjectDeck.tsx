@@ -23,7 +23,7 @@ const cards: DeckCard[] = projects.map((p) => ({
   art: (
     <Image
       src={p.image}
-      alt=""
+      alt={`Aperçu du projet ${p.title}`}
       fill
       sizes="(max-width: 640px) 90vw, 400px"
       className="object-cover object-top"
@@ -54,7 +54,7 @@ function ProjectFace({ p }: { p: Project }) {
         <span className="relative block aspect-[16/10]">
           <Image
             src={p.image}
-            alt=""
+            alt={`Aperçu du projet ${p.title}`}
             fill
             sizes="90vw"
             className="object-cover object-top"

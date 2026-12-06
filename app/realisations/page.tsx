@@ -139,7 +139,7 @@ export default function RealisationsPage() {
                   <div className={`relative ${shot.size}`}>
                     <Image
                       src={shot.src}
-                      alt=""
+                      alt={shot.label}
                       fill
                       priority={i === 0}
                       sizes="380px"

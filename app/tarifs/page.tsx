@@ -18,9 +18,9 @@ import { solutions } from "@/lib/solutions";
 import { breadcrumbLd, faqLd, priceListLd, pricingFaq } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Tarifs — Prix création site web, SEO, apps & marketing à Nador",
+  title: "Tarifs site web, SEO et apps à Nador",
   description:
-    "Tarifs transparents d'Artgon MEDIA à Nador : site vitrine dès 1 500 MAD, site Pro 4 500 MAD, e-commerce 9 000 MAD, application mobile dès 5 000 MAD, SEO et marketing dès 1 500 MAD/mois. Prix en MAD, TVA incluse.",
+    "Prix à Nador : site vitrine 1 500 MAD, site Pro 4 500 MAD, e-commerce 9 000 MAD, app dès 5 000 MAD, SEO et marketing dès 1 500 MAD/mois. TTC.",
   keywords: [
     "prix création site web Nador",
     "tarif site vitrine Maroc",

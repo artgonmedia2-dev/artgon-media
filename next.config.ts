@@ -15,9 +15,13 @@ const nextConfig: NextConfig = {
       // Anciennes pages services -> nouvelles pages locales (les 3 slugs actuels sont exclus)
       { source: `/services/:slug(${old}(?:creation-site.*|site-.*|.*site-web.*))`, destination: "/services/creation-site-web-nador", permanent: true },
       { source: `/services/:slug(${old}(?:.*seo.*|referencement.*))`, destination: "/services/referencement-seo-nador", permanent: true },
-      { source: `/services/:slug(${old}(?:marketing.*|.*ads.*|reseaux.*))`, destination: "/services/marketing-digital-nador", permanent: true },
+      { source: `/services/:slug(${old}(?:marketing.*|.*ads.*|reseaux.*|community.*))`, destination: "/services/marketing-digital-nador", permanent: true },
+      { source: "/services/maintenance:rest(.*)", destination: "/tarifs#maintenance-support", permanent: true },
       { source: `/services/:slug(${old}.*)`, destination: "/tarifs", permanent: true },
       { source: "/agence", destination: "/agence-web-nador", permanent: true },
+      // Anciennes pages villes (404 dans Search Console) -> page locale
+      { source: "/agence-web", destination: "/agence-web-nador", permanent: true },
+      { source: "/agence-web/:city", destination: "/agence-web-nador", permanent: true },
       { source: "/a-propos", destination: "/agence-web-nador", permanent: true },
       { source: "/devis", destination: "/contact", permanent: true },
       { source: "/maroc/nador", destination: "/agence-web-nador", permanent: true },

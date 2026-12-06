@@ -27,11 +27,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Agence Web & Digital à Nador — Création de site web, SEO & apps | Artgon MEDIA",
-    template: "%s | Artgon MEDIA — Nador",
+      "Artgon MEDIA — Agence digitale à Nador, Maroc",
+    template: "%s | Artgon MEDIA",
   },
   description:
-    "Artgon MEDIA, agence web & digitale à Nador : création de sites web dès 1 500 MAD, applications mobiles Flutter, référencement SEO, marketing digital & Ads et automatisation IA, pour Nador, le Maroc et la diaspora en Europe.",
+    "Agence digitale à Nador : sites web dès 1 500 MAD, applications mobiles, SEO, marketing digital et IA pour le Maroc et la diaspora. Devis gratuit.",
   applicationName: "Artgon MEDIA",
   authors: [{ name: "Artgon MEDIA", url: SITE_URL }],
   creator: "Artgon MEDIA",
